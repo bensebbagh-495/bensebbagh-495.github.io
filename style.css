@@ -367,6 +367,25 @@ main {
 .lb-prec { left: 0.5rem; }
 .lb-suiv { right: 0.5rem; }
 
+.contenu p.telechargement {
+  text-align: center;
+  margin: 2rem 0;
+}
+
+.telechargement a {
+  font-size: 2.2rem;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+#liens {
+  margin-top: 10rem;
+}
+
+#bio {
+  margin-top: 5rem;
+}
+
 /* ====================================================== */
 /* ---------- Écrans adaptés (toujours à la fin) -------- */
 /* ====================================================== */
