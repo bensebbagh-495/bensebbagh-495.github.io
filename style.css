@@ -314,8 +314,49 @@ main {
   cursor: pointer;
 }
 
+/* À garder */
+.galerie figure.pleine {
+  grid-column: 1 / -1;
+}
+
 .galerie img:hover {
   opacity: 0.85;
+}
+
+.galerie figure {
+  margin: 0;
+  min-width: 0;
+}
+
+.galerie figure.pleine {
+  grid-column: 1 / -1;
+}
+
+.galerie figcaption {
+  margin-top: 0.5rem;
+  font-family: 'Voltaire', sans-serif;
+  font-size: 0.8em;
+  color: #aaa;
+  text-align: center;
+}
+
+/* ---------- Galerie en briques (sans vides) ---------- */
+.galerie.briques {
+  display: block;        /* désactive la grille pour cette galerie */
+  column-count: 2;
+  column-gap: 1rem;
+}
+
+.galerie.briques > img,
+.galerie.briques > figure {
+  display: block;
+  width: 100%;
+  margin: 0 0 1rem;
+  break-inside: avoid;
+}
+
+.galerie.briques > figure.pleine {
+  column-span: all;
 }
 
 /* ---------- Plein écran (agrandissement des images) ---------- */
