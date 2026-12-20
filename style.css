@@ -50,6 +50,10 @@ a:hover {
   color: #4659b1;
 }
 
+a.sans-trait {
+  text-decoration: none;
+}
+
 /* ---------- Bandeau ---------- */
 header {
   display: flex;
@@ -164,6 +168,12 @@ main {
   font-size: O.8em;
   text-align: justify;
   hyphens: manual;
+}
+
+.fiche p.retour,
+.contenu p.retour {
+  margin-top: 4rem;
+  text-align: center;
 }
 
 /* Page Contact et pages classiques */
